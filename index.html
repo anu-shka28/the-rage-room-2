@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+    <title>THE RAGE ROOM 2.0 | Enter If You Dare</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="noise"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#" class="logo">RAGE<span>ROOM.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#arena">Rage Arena</a>
+            <a href="#patience">Patience Lab</a>
+            <a href="#survival">Student Zone</a>
+        </nav>
+
+        <div class="nav-controls">
+    <button class="nav-button" id="chaosBtn">
+        CHAOS MODE <span>↗</span>
+    </button>
+
+    <button class="gravity-button" id="gravityBtn">
+        <span class="gravity-indicator"></span>
+        ANTI-GRAVITY: OFF
+    </button>
+</div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <div class="eyebrow">
+                    <span class="live-dot"></span>
+                    THE INTERNET'S MOST ANNOYING EXPERIENCE
+                </div>
+
+                <h1>
+                    WELCOME TO<br>
+                    THE <span class="outline">RAGE</span><br>
+                    ROOM<span class="red-dot">.</span>
+                </h1>
+
+                <p class="hero-description">
+                    A little chaos. A lot of frustration.
+                    And absolutely no guarantee of your patience surviving.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#arena" class="primary-button">
+                        ENTER THE CHAOS <span>→</span>
+                    </a>
+                    <a href="#patience" class="secondary-button">
+                        TEST YOUR PATIENCE
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>99%</strong>
+                        <span>PATIENCE LOST</span>
+                    </div>
+                    <div>
+                        <strong>∞</strong>
+                        <span>UNNECESSARY CHAOS</span>
+                    </div>
+                    <div>
+                        <strong>0</strong>
+                        <span>PEACE GUARANTEED</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="core">
+                    <span class="core-symbol">R</span>
+                    <span class="core-text">ANGER<br>ENGINE</span>
+                </div>
+
+                <div class="floating-tag tag-one">⚠ WARNING</div>
+                <div class="floating-tag tag-two">SYSTEM UNSTABLE</div>
+                <div class="floating-tag tag-three">PATIENCE: LOW</div>
+            </div>
+
+            <div class="scroll-text">SCROLL TO LOSE YOUR PATIENCE ↓</div>
+        </section>
+
+        <!-- MARQUEE -->
+        <div class="marquee">
+            <div class="marquee-track">
+                <span>NO PEACE ALLOWED ✳ WHY ARE YOU HERE? ✳ KEEP CALM? NEVER. ✳ YOUR PATIENCE IS LOADING... ✳</span>
+                <span>NO PEACE ALLOWED ✳ WHY ARE YOU HERE? ✳ KEEP CALM? NEVER. ✳ YOUR PATIENCE IS LOADING... ✳</span>
+            </div>
+        </div>
+
+        <!-- PATIENCE METER -->
+        <section class="section patience-section" id="patience">
+            <div class="section-heading">
+                <span class="section-label">01 / PATIENCE LAB</span>
+                <h2>HOW MUCH <span>PATIENCE</span><br>DO YOU HAVE LEFT?</h2>
+                <p>Every interaction comes at a cost. Good luck.</p>
+            </div>
+
+            <div class="patience-card">
+                <div class="meter-top">
+                    <span>YOUR PATIENCE LEVEL</span>
+                    <strong id="patienceValue">100%</strong>
+                </div>
+
+                <div class="meter-track">
+                    <div class="meter-fill" id="patienceFill"></div>
+                </div>
+
+                <div class="meter-bottom">
+                    <span id="patienceStatus">UNREASONABLY CALM</span>
+                    <span>MAXIMUM: 100%</span>
+                </div>
+
+                <p class="meter-message" id="patienceMessage">
+                    Your peace is temporary. Enjoy it while it lasts.
+                </p>
+
+                <button class="reset-button" id="resetPatience">
+                    RESTORE MY SANITY ↻
+                </button>
+            </div>
+        </section>
+
+        <!-- RAGE ARENA -->
+        <section class="section arena-section" id="arena">
+            <div class="section-heading">
+                <span class="section-label">02 / THE RAGE ARENA</span>
+                <h2>MAKE A <span>CHOICE.</span></h2>
+                <p>Choose wisely. Actually, it doesn't matter.</p>
+            </div>
+
+            <div class="choice-card">
+                <div class="choice-warning">⚠ IMPORTANT LIFE DECISION</div>
+
+                <h3>DO YOU THINK<br>YOU CAN HANDLE THIS WEBSITE?</h3>
+
+                <p>Be honest. We are judging you anyway.</p>
+
+                <div class="choice-buttons">
+                    <button class="choice-btn yes-btn" id="yesBtn">YES ✦</button>
+                    <button class="choice-btn no-btn" id="noBtn">NO</button>
+                    <button class="choice-btn okay-btn" id="okayBtn">OKAY ✓</button>
+                </div>
+
+                <div class="choice-result" id="choiceResult" aria-live="polite">
+                    YOUR ANSWER IS UNDER INVESTIGATION.
+                </div>
+            </div>
+        </section>
+
+        <!-- STUDENT SURVIVAL ZONE -->
+        <section class="section survival-section" id="survival">
+            <div class="section-heading">
+                <span class="section-label">03 / STUDENT SURVIVAL ZONE</span>
+                <h2>ACADEMIC <span>SURVIVAL.</span></h2>
+                <p>Because college is already testing your patience.</p>
+            </div>
+
+            <div class="survival-grid">
+                <div class="survival-card">
+                    <span class="tool-icon">📊</span>
+                    <span class="tool-number">TOOL 01</span>
+                    <h3>Attendance Panic</h3>
+                    <p>Check your attendance percentage before your professor does.</p>
+                    <button class="tool-button" id="attendanceBtn">COMING SOON ↗</button>
+                </div>
+
+                <div class="survival-card">
+                    <span class="tool-icon">⏳</span>
+                    <span class="tool-number">TOOL 02</span>
+                    <h3>Focus Mode</h3>
+                    <p>For people who open their books and somehow end up scrolling.</p>
+                    <button class="tool-button" id="focusBtn">COMING SOON ↗</button>
+                </div>
+
+                <div class="survival-card">
+                    <span class="tool-icon">📝</span>
+                    <span class="tool-number">TOOL 03</span>
+                    <h3>Assignment Rescue</h3>
+                    <p>Keep track of your assignments before deadlines attack.</p>
+                    <button class="tool-button" id="assignmentBtn">COMING SOON ↗</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="footer-logo">RAGE<span>ROOM.</span></div>
+            <p>BUILT TO TEST YOUR PATIENCE. DESIGNED TO SURVIVE YOUR SEMESTER.</p>
+            <span>© 2026 THE RAGE ROOM 2.0 — ENTER AT YOUR OWN RISK.</span>
+        </footer>
+    </main>
+
+    <!-- NOTIFICATION -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <span>⚠</span>
+        <p id="toastMessage">YOUR PATIENCE IS RUNNING LOW.</p>
+        <button id="closeToast" aria-label="Close notification">×</button>
+    </div>
+
+</body>
+</html>
